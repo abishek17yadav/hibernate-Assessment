@@ -1,0 +1,19 @@
+<hibernate-mapping package="com.example">
+
+    <class name="Product" table="products">
+
+        <id name="id" type="long">
+            <generator class="identity"/>
+        </id>
+
+        <property name="name"/>
+        <property name="description"/>
+        <property name="category"/>
+        <property name="quantity"/>
+        <property name="price"/>
+        <property name="sku" unique="true"/>
+        <property name="active"/>
+
+    </class>
+
+</hibernate-mapping>
